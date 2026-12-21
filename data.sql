@@ -1,0 +1,116 @@
+INSERT INTO departments (dept_id, dept_name, building) VALUES
+(1, 'Kompüter elmləri', 'A korpusu'),
+(2, 'Riyaziyyat',       'C korpusu'),
+(3, 'İqtisadiyyat',     'B korpusu'),
+(4, 'Fizika',           'D korpusu');
+
+INSERT INTO instructors (instructor_id, full_name, dept_id) VALUES
+(1, 'R. Həsənov',   1),
+(2, 'N. İsmayılov', 1),
+(3, 'L. Əliyeva',   2),
+(4, 'E. Məmmədli',  2),
+(5, 'F. Quliyev',   3),
+(6, 'G. Rzayeva',   3),
+(7, 'S. Babayev',   4);
+
+INSERT INTO courses (course_code, title, credits, dept_id, instructor_id) VALUES
+('CS101',   'Proqramlaşdırmaya giriş',   4, 1, 1),
+('CS205',   'Verilənlər bazası',         3, 1, 2),
+('CS310',   'Alqoritmlər',               4, 1, 1),
+('MATH101', 'Riyazi analiz',             4, 2, 4),
+('MATH201', 'Xətti cəbr',                3, 2, 3),
+('MATH301', 'Ehtimal nəzəriyyəsi',       3, 2, 3),
+('ECON110', 'Mikroiqtisadiyyat',         3, 3, 5),
+('ECON220', 'Makroiqtisadiyyat',         3, 3, 6),
+('PHYS101', 'Fizika I',                  4, 4, 7),
+('PHYS201', 'Elektrik və maqnetizm',     3, 4, 7);  -- heç bir tələbəsi yoxdur
+
+INSERT INTO students (student_id, full_name, email) VALUES
+('S101', 'Aysel Məmmədova', 'aysel@uni.edu'),
+('S102', 'Tural Kərimov',   'tural@uni.edu'),
+('S103', 'Leyla Hüseynova', 'leyla@uni.edu'),
+('S104', 'Elvin Əliyev',    'elvin@uni.edu'),
+('S105', 'Nigar Quliyeva',  'nigar@uni.edu'),
+('S106', 'Kamran Rzayev',   'kamran@uni.edu'),
+('S107', 'Səbinə Hacıyeva', 'sebine@uni.edu'),
+('S108', 'Orxan Babayev',   'orxan@uni.edu'),
+('S109', 'Aynur Səfərova',  'aynur@uni.edu'),
+('S110', 'Rəşad Mustafayev','resad@uni.edu'),
+('S111', 'Günel Əhmədova',  'gunel@uni.edu'),
+('S112', 'Murad İbrahimov', 'murad@uni.edu'),
+('S113', 'Fidan Nəsirova',  'fidan@uni.edu'),
+('S114', 'Emil Cəfərov',    'emil@uni.edu'),
+('S115', 'Ləman Vəliyeva',  'leman@uni.edu'),
+('S116', 'Cavid Hüseynov',  'cavid@uni.edu');  -- heç bir kursa yazılmayıb
+
+INSERT INTO student_phones (student_id, phone) VALUES
+('S101', '050-111-2233'), ('S101', '055-444-5566'),
+('S102', '070-222-3344'),
+('S103', '051-333-4455'), ('S103', '077-666-7788'),
+('S104', '050-123-4567'),
+('S105', '055-234-5678'), ('S105', '070-234-5679'),
+('S106', '051-345-6789'),
+('S107', '077-456-7890'),
+('S108', '050-567-8901'),
+('S109', '055-678-9012'), ('S109', '051-678-9013'),
+('S110', '070-789-0123'),
+('S111', '077-890-1234'),
+('S112', '050-901-2345'),
+('S113', '055-012-3456'),
+('S114', '051-111-0000'),
+('S115', '070-222-1111'),
+('S116', '077-333-2222');
+
+-- Yaz 2026 (əvvəlki semestr)
+INSERT INTO enrollments (student_id, course_code, semester, grade) VALUES
+('S103', 'ECON110', 'Yaz 2026', 82),
+('S106', 'CS101',   'Yaz 2026', 45),
+('S102', 'MATH101', 'Yaz 2026', 70),
+('S107', 'MATH101', 'Yaz 2026', 75);
+
+-- Payız 2026
+INSERT INTO enrollments (student_id, course_code, semester, grade) VALUES
+('S101', 'CS101',   'Payız 2026', 91),
+('S101', 'MATH201', 'Payız 2026', 78),
+('S101', 'CS205',   'Payız 2026', 85),
+('S101', 'MATH101', 'Payız 2026', 72),
+('S102', 'CS101',   'Payız 2026', 65),
+('S102', 'CS205',   'Payız 2026', 88),
+('S102', 'CS310',   'Payız 2026', 70),
+('S102', 'ECON110', 'Payız 2026', 60),
+('S103', 'MATH201', 'Payız 2026', 95),
+('S103', 'ECON220', 'Payız 2026', 90),
+('S103', 'MATH301', 'Payız 2026', 87),
+('S103', 'PHYS101', 'Payız 2026', 80),
+('S104', 'CS101',   'Payız 2026', 74),
+('S104', 'MATH101', 'Payız 2026', 68),
+('S104', 'PHYS101', 'Payız 2026', 55),
+('S105', 'CS205',   'Payız 2026', 92),
+('S105', 'CS310',   'Payız 2026', 89),
+('S105', 'MATH201', 'Payız 2026', 93),
+('S105', 'ECON110', 'Payız 2026', 91),
+('S106', 'CS101',   'Payız 2026', 58),
+('S106', 'MATH101', 'Payız 2026', 63),
+('S107', 'ECON110', 'Payız 2026', 77),
+('S107', 'ECON220', 'Payız 2026', 81),
+('S107', 'MATH201', 'Payız 2026', 69),
+('S108', 'PHYS101', 'Payız 2026', 84),
+('S108', 'MATH101', 'Payız 2026', 79),
+('S108', 'CS101',   'Payız 2026', 71),
+('S109', 'CS101',   'Payız 2026', 96),
+('S109', 'CS205',   'Payız 2026', 94),
+('S109', 'CS310',   'Payız 2026', 98),
+('S110', 'ECON110', 'Payız 2026', 66),
+('S110', 'ECON220', 'Payız 2026', 72),
+('S111', 'MATH201', 'Payız 2026', 88),
+('S111', 'MATH301', 'Payız 2026', 85),
+('S112', 'PHYS101', 'Payız 2026', 61),
+('S112', 'CS101',   'Payız 2026', 59),
+('S112', 'MATH101', 'Payız 2026', 57),
+('S113', 'ECON220', 'Payız 2026', 79),
+('S113', 'ECON110', 'Payız 2026', 83),
+('S114', 'CS205',   'Payız 2026', 76),
+('S114', 'CS310',   'Payız 2026', 81),
+('S114', 'MATH301', 'Payız 2026', 74),
+('S115', 'MATH101', 'Payız 2026', 90),
+('S115', 'MATH201', 'Payız 2026', 86);
